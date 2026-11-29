@@ -18,12 +18,12 @@ export function Header() {
           aria-label="Ahmed Wedding Films home"
         >
           <Image
-            src="/logo.jpg"
+            src="/logo.svg"
             alt="Ahmed Wedding Films"
-            width={180}
-            height={60}
+            width={200}
+            height={50}
             priority
-            className="h-12 w-auto object-contain transition-opacity duration-300 group-hover:opacity-80"
+            className="h-14 w-auto transition-opacity duration-300 group-hover:opacity-75"
           />
         </a>
 

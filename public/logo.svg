@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" fill="none">
+  <!-- Decorative rings emblem -->
+  <g transform="translate(160, 14)">
+    <!-- Left ring -->
+    <circle cx="-7" cy="0" r="6.5" stroke="#9e7f4f" stroke-width="1.1" fill="none" opacity="0.85"/>
+    <!-- Right ring -->
+    <circle cx="7" cy="0" r="6.5" stroke="#9e7f4f" stroke-width="1.1" fill="none" opacity="0.85"/>
+    <!-- Tiny botanical sprig dots -->
+    <circle cx="0" cy="-11" r="1" fill="#9e7f4f" opacity="0.5"/>
+    <line x1="0" y1="-10" x2="0" y2="-8.5" stroke="#9e7f4f" stroke-width="0.7" opacity="0.5"/>
+    <line x1="-2.5" y1="-9" x2="0" y2="-8.5" stroke="#9e7f4f" stroke-width="0.6" opacity="0.4"/>
+    <line x1="2.5" y1="-9" x2="0" y2="-8.5" stroke="#9e7f4f" stroke-width="0.6" opacity="0.4"/>
+  </g>
+
+  <!-- Thin horizontal rule above text -->
+  <line x1="60" y1="30" x2="260" y2="30" stroke="#9e7f4f" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- AHMED — primary wordmark -->
+  <text
+    x="160"
+    y="50"
+    text-anchor="middle"
+    font-family="'Cormorant Garamond', 'Didot', 'Georgia', serif"
+    font-size="21"
+    font-weight="400"
+    letter-spacing="10"
+    fill="#9e7f4f"
+  >AHMED</text>
+
+  <!-- Thin horizontal rule below AHMED -->
+  <line x1="60" y1="58" x2="260" y2="58" stroke="#9e7f4f" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- WEDDING FILMS — sub-wordmark -->
+  <text
+    x="160"
+    y="73"
+    text-anchor="middle"
+    font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif"
+    font-size="8.5"
+    font-weight="400"
+    letter-spacing="5.5"
+    fill="#c5a673"
+    opacity="0.9"
+  >WEDDING FILMS</text>
+</svg>
