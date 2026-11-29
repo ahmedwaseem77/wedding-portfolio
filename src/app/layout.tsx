@@ -18,11 +18,11 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Ahmed Ali — Wedding Films | Bespoke Wedding Cinematography",
+  title: "Ahmed Wedding Films | Bespoke Wedding Cinematography",
   description:
     "Timeless, story-led wedding films crafted for English and international destination couples. Hover any film to preview instantly with sound, or watch the full 1080p feature.",
   openGraph: {
-    title: "Ahmed Ali — Wedding Films",
+    title: "Ahmed Wedding Films",
     description:
       "Bespoke wedding cinematography crafted with quiet restraint, natural light, and authentic sound.",
     type: "website",

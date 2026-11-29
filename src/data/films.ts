@@ -12,8 +12,8 @@ export interface WeddingFilm {
 }
 
 export const STUDIO_INFO = {
-  brandName: "Ahmed Ali",
-  brandTag: "Wedding Films",
+  brandName: "Ahmed Wedding Films",
+  brandTag: "Bespoke Wedding Cinematography",
   subtitle: "Bespoke Wedding Cinematography",
   email: "iahmedwaseem7@gmail.com",
   whatsappNumbers: [

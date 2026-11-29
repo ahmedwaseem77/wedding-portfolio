@@ -1,6 +1,6 @@
 "use client";
 
-import { STUDIO_INFO } from "@/data/films";
+import Image from "next/image";
 import { usePortfolioAudio } from "./AudioContext";
 
 export function Header() {
@@ -14,48 +14,17 @@ export function Header() {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3.5 sm:px-8 lg:px-12">
         <a
           href="#"
-          className="group flex items-center gap-3 focus:outline-none"
-          aria-label="Ahmed Ali Wedding Films home"
+          className="group flex items-center focus:outline-none"
+          aria-label="Ahmed Wedding Films home"
         >
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#9e7f4f]/45 bg-[#f3ede3] transition-colors duration-300 group-hover:border-[#9e7f4f]">
-            <svg
-              viewBox="0 0 36 36"
-              fill="none"
-              className="h-6 w-6 text-[#9e7f4f]"
-              aria-hidden="true"
-            >
-              <circle
-                cx="18"
-                cy="18"
-                r="14.5"
-                stroke="currentColor"
-                strokeWidth="0.85"
-                strokeOpacity="0.65"
-              />
-              <path
-                d="M11 23.5L15.1 12.5L19.2 23.5M12.3 20.1H17.9"
-                stroke="#1a1916"
-                strokeWidth="1.15"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-              <path
-                d="M19.5 23.5L22.6 12.5L25.7 23.5M20.5 20.1H24.7"
-                stroke="currentColor"
-                strokeWidth="1.15"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </span>
-          <span className="flex flex-col leading-none">
-            <span className="font-serif text-lg font-medium tracking-wide text-[#1a1916] sm:text-xl">
-              {STUDIO_INFO.brandName}
-            </span>
-            <span className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.24em] text-[#9e7f4f]">
-              {STUDIO_INFO.brandTag}
-            </span>
-          </span>
+          <Image
+            src="/logo.jpg"
+            alt="Ahmed Wedding Films"
+            width={180}
+            height={60}
+            priority
+            className="h-12 w-auto object-contain transition-opacity duration-300 group-hover:opacity-80"
+          />
         </a>
 
         <nav
